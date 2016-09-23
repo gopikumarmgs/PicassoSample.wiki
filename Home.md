@@ -8,9 +8,9 @@ How To Configure Picasso
 
 Open build.gradle(Module:app) (module level) and add the following dependencies;
 
-dependencies {
-    compile 'com.squareup.picasso:picasso:2.3.3'
-}
+    dependencies {
+        compile 'com.squareup.picasso:picasso:2.3.3'
+     }
 
 How to Use Picasso
 
